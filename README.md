@@ -153,7 +153,7 @@ A operação 5 é a mais importante pro teste: ela é **não idempotente** (igua
 Primeiro clone o repositório e entre na pasta:
 
 ```bash
-git clone <link-do-repositorio>
+git clone https://github.com/ClaritaIF/Atividade-Request-Reply
 cd Atividade-Request-Reply
 ```
 
